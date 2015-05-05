@@ -1,4 +1,4 @@
-Enhancements
+# Enhancements
 
 A list of thing people have requested but mostly not implemented themselves.
 
@@ -8,7 +8,10 @@ A list of thing people have requested but mostly not implemented themselves.
 * permanently explored maps
 
 ***
+# insert trigger
 
+the basic premise here is that the team shadowrunners is teleported to the map object with the tag insert_ABC where ABC is the value of s.Travel and then the camera should teleport to playeCharacter0
+ 
 ### example map node for insert trigger
 ```oddl
 props {
