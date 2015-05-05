@@ -10,7 +10,9 @@ A list of thing people have requested but mostly not implemented themselves.
 ***
 # insert trigger
 
-the basic premise here is that the team shadowrunners is teleported to the map object with the tag insert_ABC where ABC is the value of s.Travel and then the camera should teleport to playeCharacter0
+the basic premise here is that the team shadow-runners is teleported to the map object with the tag insert_ABC where ABC is the value of s.Travel and then the camera should teleport to playerCharacter0
+
+as a result of changing the insert from plethora of triggers with hard coded magic numbers include a reduction in the number of triggers processed on map and the fact that if the entire contents of the map are moved in the editor the insert points move with the map rather than having to be individually re-targeted.
  
 ### example map node for insert trigger
 ```oddl
@@ -36,7 +38,7 @@ props {
 ### not properly functional insert trigger
 ```oddl
 triggers {
-  name: "NewTrigger"
+  name: "init_insert"
   events {
     ops {
       functionName: "On Map Start"
@@ -46,7 +48,7 @@ triggers {
   }
   actions {
     ops {
-      functionName: "Teleport Actor near Point"
+      functionName: "Teleport Actor"
       args {
         call_value {
           functionName: "All Actors on Team"
@@ -74,13 +76,13 @@ triggers {
           }
           args {
             call_value {
-              functionName: "Nothing Selected"
+              functionName: "Get Map Item (SceneDimension)"
+              args {
+                string_value: "Default"
+              }
             }
           }
         }
-      }
-      args {
-        int_value: 2
       }
       args {
         call_value {
@@ -121,7 +123,7 @@ triggers {
                 call_value {
                   functionName: "Get Map Item (Prop)"
                   args {
-                    string_value: "51f6a66f336331703b0013e6"
+                    string_value: "533697b83363313044004e4e"
                   }
                 }
               }
@@ -152,13 +154,24 @@ triggers {
         }
       }
     }
+    ops {
+      functionName: "Teleport Camera To Actor"
+      args {
+        call_value {
+          functionName: "Get Map Item (Player)"
+          args {
+            int_value: 0
+          }
+        }
+      }
+    }
   }
   isActive: true
   idRef {
-    id: "55451493646632741f00423c"
+    id: "55452abd646632741f00424a"
   }
   elseActions {
   }
-  is_oneshot: true
+  is_oneshot: false
 }
 ```
