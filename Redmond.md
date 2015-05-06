@@ -6,23 +6,25 @@
 # Redmond
 
 ### adjacent leaf and hub scenes
-* The Docks & Bottling plant can be reached by taking the East most road North.
-* The Rats Nest is East of the exit to the docks
-* The Graveyard & Xalthu crypt are reached by heading south at the southwest corner
-* Downtown & points beyond are reached by heading west at the southwest corner
+* The `Docks` & `Bottling plant` can be reached by taking the East most road North.
+* The `Rats Nest` is East of the exit to the docks
+* The `Graveyard` & `Xalthu` crypt are reached by heading south at the southwest corner
+* `Downtown` & points beyond are reached by heading west at the southwest corner
 
 ### Buildings & Notable NPCs
 `Wyverns tooth` in the North corner of Redmond
-- hire ricky the raccoon shaman
-- get jobs from eric gunderson
-Arbors Embrace shows up later with jobs across the street to the south of Wyverns tooth
-Trevor has a stall across the street to the west of the Wyverns tooth.
+- hire `Ricky` the raccoon shaman
+- get jobs from `Eric Gunderson`
+
+`Arbors Embrace` shows up later with jobs across the street to the south of `Wyverns tooth`
+
+`Trevor` has a stall across the street to the west of the `Wyverns tooth`.
 - Trevor will/did see Piper abducted (leading to the barrens squat)
 - Trevor has a lead on information about the Yakuza
 
-The Albino Dragon apartment building is east of Trevor.
+`The Albino Dragon` apartment building is east of Trevor.
 
-The squat is at the West corner of Redmond points include
+The `squat` is at the West corner of Redmond points include
 - ~~a Johnson who take deliveries after `Frosty` runs~~
 - `Half Jack` who sells decks, programs and extra deck memory.
 - A sadist (who quite often need to die) and his mooks
