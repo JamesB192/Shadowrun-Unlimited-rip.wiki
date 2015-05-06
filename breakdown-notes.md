@@ -52,12 +52,14 @@
 |11	|-3	|0	|221	|W	|RatsNest|
 |16	|26	|0	|169	|N	|GraveYard|
 |102	|-46	|0	|210	|E	|Matrix|
+|-	|-11	|0	|210	|E	|spawn (moved)	|
 
 ### Docks
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
 |1	|7	|0	|-57	|E	|Warehouse|
 |4	|25	|0	|-11	|N	|Redmond|
+|-	|25	|0	|-11	|N	|spawn (Redmond)|
 
 ### DownTown
 |Number	|X	|Y	|Z	|Direction |From    |
@@ -71,4 +73,34 @@
 |22	|-29	|0	|4	|E	|RoscoStore|
 |103	|-53	|0	|-8.7	|S	|Matrix/Taxi|
 |103(29)	|-14	|0	|40	|W	|Security/Taxi|
-||
+|-	|-14	|0	|40	|W	|Spawn(Redmond)	|
+
+### Northside
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|1 	|20	|0	|188	|N	|Downtown|
+|2	|-2	|0	|215	|E	|Generax|
+|4	|-43	|0	|210	|S	|Telestrian|
+|7	|10	|0	|159	|W	|RanierApartments|
+|8	|-100	|0	|162.65	|S	|AGChemicals|
+|105	|8	|0	|209	|S	|Hub|
+|-	|-17	|0	|201	|S	|SkeletonClub|
+
+### Penumbra
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|3	|-63	|0	|3	|E	|Puyallup	|
+|13	|-86	|0	|24	|E	|Downtown	|
+|15	|11	|0	|-3	|E	|AdamsClinic	|
+|106	|-45	|0	|21.16	|E	|Matrix	|
+|-	|-46	|0	|22	|E	|PenumbraClub	|
+
+### Puyallup
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|1	|167	|0	|313	|W	|Penumbra	|
+|2	|143	|0	|283	|E	|WildYak	|
+|5	|155	|0	|304	|S	|WareSafehouse	|
+|6	|145	|0	|223	|E	|GangBuilding	|
+|104	|118	|0	|300	|S	|Matrix	|
+|-	|167	|0	|309	|W	|Penumbra
