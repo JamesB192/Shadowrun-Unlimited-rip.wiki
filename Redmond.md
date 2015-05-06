@@ -9,7 +9,7 @@
 * The `Docks` & `Bottling plant` can be reached by taking the East most road North.
 * The `Rats Nest` is East of the exit to the docks
 * The `Graveyard` & `Xalthu` crypt are reached by heading south at the southwest corner
-* `Downtown` & points beyond are reached by heading west at the southwest corner
+* [Downtown](./Downtown) & points beyond are reached by heading west at the southwest corner
 
 ### Buildings & Notable NPCs
 `Wyverns tooth` in the North corner of Redmond
