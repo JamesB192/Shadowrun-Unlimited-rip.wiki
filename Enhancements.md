@@ -6,6 +6,8 @@ A list of thing people have requested but mostly not implemented themselves.
 * more mission variety
 * Advancable Hirelings
 * permanently explored maps
+* more detailed cash flow statements
+* more plot
 
 ***
 # insert trigger
