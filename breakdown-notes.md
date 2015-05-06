@@ -46,6 +46,10 @@
 |16	|0	|6	|W	|JackalsLantern	|
 |4	|0	|13	|E	|XalthuCatcomb	|
 |17	|0	|22	|E	|YakuzaLab	|
+|3	|0	|-6	|N	|SkeletonClub	|
+|11	|0	|1.36	|N	|WyvernsTooth	|
+
+
 
 ### AlbinoDragon
 |Number	|X	|Y	|Z	|Direction |From    |
@@ -59,6 +63,13 @@
 |-	|2	|0	|1	|N	|Redmond	|
 |-	|-32.4	|0	|-26.85	|E	|stairsup	|
 |-	|0.65	|0	|-23.7	|E	|stairsdown	|
+
+### Rat's Nest
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|-	|47	|0	|51	|N	|Redmond	|
+|-	|87	|0	|-25	|S	|ArenaExit	|
+|-	|52	|0	|-69	|S	|ArenaEntrance	|
 
 ### Redmond
 |Number	|X	|Y	|Z	|Direction |From    |
