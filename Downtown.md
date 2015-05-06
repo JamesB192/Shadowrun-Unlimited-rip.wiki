@@ -1,9 +1,9 @@
 # Downtown
 
 ## Adjecent Scenes
-* `Redmond` is to the East via the South East corner
-* `Penumbra district` is South via South West corner
-* `Northside` is North via the North West corner
+* [Redmond](../Redmond) is to the East via the South East corner
+* [Penumbra district](../Penumbra) is South via South West corner
+* [Northside](../Northside) is North via the North West corner
 
 ## Buildings and Notable NPCs
 The `downtown clinic` is in the North West corner (run by `Sara Castle`)
@@ -21,4 +21,4 @@ Near the North East corner of the map are the `Royale apartments`
 - weapons permits,
 - a lead on Yakuza information (after talking to Trevor in Redmond)
 
-Rumors hint of a new club moving into the South Eastern area of `Downtown`
+Rumors hint of a new club moving into the South Eastern area of [Downtown](.)
