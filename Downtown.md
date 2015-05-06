@@ -1,9 +1,9 @@
 # Downtown
 
 ## Adjecent Scenes
-* [Redmond](../Redmond) is to the East via the South East corner
-* [Penumbra district](../Penumbra) is South via South West corner
-* [Northside](../Northside) is North via the North West corner
+* [Redmond](./Redmond) is to the East via the South East corner
+* [Penumbra district](./Penumbra) is South via South West corner
+* [Northside](./Northside) is North via the North West corner
 
 ## Buildings and Notable NPCs
 The `downtown clinic` is in the North West corner (run by `Sara Castle`)
