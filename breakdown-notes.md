@@ -38,6 +38,28 @@
 
 # arrival nodes
 
+### Leaves
+|X	|Y	|Z	|Direction |where    |
+|-------|-------|-------|----------|--------|
+|27	|0	|5	|N	|Morgue	|
+|6	|0	|3	|W	|StokersCoffin	|
+|16	|0	|6	|W	|JackalsLantern	|
+|4	|0	|13	|E	|XalthuCatcomb	|
+|17	|0	|22	|E	|YakuzaLab	|
+
+### AlbinoDragon
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|5	|10	|0	|12	|W	|Redmond	|
+|-	|2	|0	|2	|S	|Matrix	|
+
+### RedmondSquat
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|-	|2	|0	|1	|N	|Redmond	|
+|-	|-32.4	|0	|-26.85	|E	|stairsup	|
+|-	|0.65	|0	|-23.7	|E	|stairsdown	|
+
 ### Redmond
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
@@ -103,4 +125,8 @@
 |5	|155	|0	|304	|S	|WareSafehouse	|
 |6	|145	|0	|223	|E	|GangBuilding	|
 |104	|118	|0	|300	|S	|Matrix	|
-|-	|167	|0	|309	|W	|Penumbra
+|-	|167	|0	|309	|W	|Penumbra|
+
+### 
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
