@@ -49,6 +49,11 @@
 |3	|0	|-6	|N	|SkeletonClub	|
 |11	|0	|1.36	|N	|WyvernsTooth	|
 
+### Graveyard
+|Number	|X	|Y	|Z	|Direction |From    |
+|-------|-------|-------|-------|----------|--------|
+|-	|-10	|0	|18	|S	|spawn (redmond)	|
+|2	|-29	|0	|-13	|S	|XalthuCatacomb	|
 
 
 ### AlbinoDragon
