@@ -6,7 +6,7 @@ IF
        Ricky-Hired (bool) is true
 Do
        Activate Spawners with tag Ricky without smoothing
-       Warp Teleport ( Single Actor: (Nearest Actor to Player Character 0 with the tag Ricky )) within 1 tile of PC0 with No Facing
+       Warp Teleport ( Single Actor: (Nearest Actor to PC0 with the tag Ricky )) within 1 tile of PC0 with No Facing
 ```
 
 ```oddl
@@ -32,5 +32,5 @@ Runner-Ricky Vanish
 When
        Ricky Vanish
 Do
-       Kill ( Single Actor: (Nearest Actor to Player Character 0 with the tag Ricky )) ( Death Method: Vanish Facing(facing) withouth Crit FX )
+       Kill ( Single Actor: (Nearest Actor to PC0 with the tag Ricky )) ( Death Method: Vanish Facing(facing) without Crit FX )
 ```
