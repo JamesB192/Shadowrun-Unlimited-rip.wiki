@@ -111,10 +111,10 @@ Pay Data 1
 
 Pay Data 1 Integrity
 	IF
-		If < Single Actor Player Character 0 > <does not have> the item <Pay Data 1>
+		If < Single Actor PC0 > <does not have> the item <Pay Data 1>
 	DO
 		g:Deck_Storage_Used += 10
-		Add the item <Pay Data 1> to the inventory of < Single Actor Player Character 0 >
+		Add the item <Pay Data 1> to the inventory of < Single Actor PC0 >
 		Set Screen Label <storage capacity> to display progress with <storage capacity> using (g:Deck_Storage_Used / 10) of (g:Deck_total_Storage / 10)
 	ELSE
 		Run <Pay Data 2 Integrity> <with> condition checking <without> current arguments, and <wait> until it finishes
