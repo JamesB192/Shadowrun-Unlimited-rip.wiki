@@ -44,6 +44,8 @@ Door-Disable test (1)
 ===
 
 ### Matrix paydata layout
+
+23 triggers per branch * 6 branches = 138 triggers+
 ```
 System Data B-PayData
 	When
