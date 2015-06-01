@@ -39,141 +39,23 @@ props {
 
 ### not properly functional insert trigger
 ```oddl
-triggers {
-  name: "init_insert"
-  events {
-    ops {
-      functionName: "On Map Start"
-    }
-  }
-  conditions {
-  }
-  actions {
-    ops {
-      functionName: "Teleport Actor"
-      args {
-        call_value {
-          functionName: "All Actors on Team"
-          args {
-            call_value {
-              functionName: "Get Preset Value (string)"
-              args {
-                string_value: "FactionList"
-              }
-              args {
-                int_value: 0
-              }
-            }
-          }
-          args {
-            call_value {
-              functionName: "Get Preset Value (int)"
-              args {
-                string_value: "AllOrAny"
-              }
-              args {
-                int_value: 0
-              }
-            }
-          }
-          args {
-            call_value {
-              functionName: "Get Map Item (SceneDimension)"
-              args {
-                string_value: "Default"
-              }
-            }
-          }
-        }
-      }
-      args {
-        call_value {
-          functionName: "Current Location of Prop"
-          args {
-            call_value {
-              functionName: "Nearest Tagged Prop to Prop"
-              args {
-                call_value {
-                  functionName: "Tag From String"
-                  args {
-                    call_value {
-                      functionName: "Append (string)"
-                      args {
-                        call_value {
-                          functionName: "Convert (int) to (string)"
-                          args {
-                            call_value {
-                              functionName: "Get Story Variable (int)"
-                              args {
-                                string_value: "51f15c62336331d02c00440e"
-                              }
-                              args {
-                                string_value: "Travel"
-                              }
-                            }
-                          }
-                        }
-                      }
-                      args {
-                        string_value: "insert_"
-                      }
-                    }
-                  }
-                }
-              }
-              args {
-                call_value {
-                  functionName: "Get Map Item (Prop)"
-                  args {
-                    string_value: "533697b83363313044004e4e"
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-      args {
-        call_value {
-          functionName: "Get Preset Value (int)"
-          args {
-            string_value: "FacingDirection"
-          }
-          args {
-            int_value: 0
-          }
-        }
-      }
-      args {
-        call_value {
-          functionName: "Get Preset Value (int)"
-          args {
-            string_value: "TeleportMethod"
-          }
-          args {
-            int_value: 0
-          }
-        }
-      }
-    }
-    ops {
-      functionName: "Teleport Camera To Actor"
-      args {
-        call_value {
-          functionName: "Get Map Item (Player)"
-          args {
-            int_value: 0
-          }
-        }
-      }
-    }
-  }
-  isActive: true
-  idRef {
-    id: "55452abd646632741f00424a"
-  }
-  elseActions {
-  }
-  is_oneshot: false
-}
+init_insert
+WHEN
+	on map load
+DO
+	teleport all actors on team shadowrunners in dimension default to prop nearest PC0 with tag "insert_"+g:travel.toString()
+	Teleport the camera to PC0
+	send event(populate jobs)
+	set primary waypoint on prop nearest PC0 with tag "waystory_"+g:storyStep.toString()
+```
+
+set waypoints for jobs
+```oddl
+waypoint_jobs
+WHEN
+	event(populate jobs)
+IF
+	g:runSuccess === false
+DO
+	set primary waypoint on prop nearest PC0 with tag "wayjob_"+g:runIdentifier.toString()
 ```
