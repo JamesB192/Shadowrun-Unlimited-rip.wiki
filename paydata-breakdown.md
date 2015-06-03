@@ -121,3 +121,18 @@ Pay Data 1 Integrity
 	ELSE
 		Run <Pay Data 2 Integrity> <with> condition checking <without> current arguments, and <wait> until it finishes
 ```
+
+###php conversion color
+```php
+$parent_color="BLUE";
+$parent_size=10;
+$parent_ref="52d9e7603363312427001297";
+
+$length=9
+$loop=8;
+$this_numstring=$hands[$loop][0];
+$this_hand=$loop+1;
+$this_dataIdRef=$hands[$loop][1];
+$this_integrityIdRef=$hands[$loop][2];
+$next_integrityIdRef=$hands[($loop+1)%$length][2];
+```
