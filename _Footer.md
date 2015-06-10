@@ -1,5 +1,5 @@
 ### Hub Zones
-(Downtown) (Northside) (Penumbra) [Puyallup] [Redmond](Redmond)
+[Downtown](Downtown) [Northside](Northside) [Penumbra](Penumbra) [Puyallup](Puyallup) [Redmond](Redmond)
 
 ### dev notes
 
