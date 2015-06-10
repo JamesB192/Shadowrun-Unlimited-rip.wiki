@@ -82,7 +82,8 @@ team_affiliations {
   affiliation: 1
   affiliation: 1
   affiliation: 0
-}```
+}
+```
 
 ### 52
 The Gaes Pact trigger (hah)
