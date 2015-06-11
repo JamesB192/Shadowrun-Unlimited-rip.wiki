@@ -1,3 +1,38 @@
+### Pay Data
+```fauxscript
+$(map).on({ "PayDataStart":function(){
+                if(g:deckStorageFileCount<6) {
+                        g:deckStorageFileCount++;
+                        throw(randomData);
+                  } else {
+                        system.displayText("You can not have more than six PayData files in storage"...)
+                  }
+          }, "randomData":function(){
+                payData=rand(1,9);
+                throw(payData);
+          }, "payData":function(){
+                if((nodeLevel=="BLUE")&&(g:Deck_Storage_Used > (g:Deck_total-Storage - 10))) {
+                        system.displayText("Your deck storage is full. Better unload some of your digital loot"...)
+                  } else {
+                        switch(payData) {
+                                case 1: payData1Integrity();
+                               ...
+                                case 9: payData9Integrity();
+                          }
+                  }
+          }
+  });
+
+// last item of list calls first on fail
+func payData1Integrity() {
+        if(map.actors.PC0.hasItem("Pay Data BLUE 1")) {
+                map.actors.PC0.recieveItem("Pay Data BLUE 1")
+          } else {
+                payData2Integrity();
+          }
+  }
+````
+
 ### lighting
 ```fauxscript
 $(map).ready(func(){
