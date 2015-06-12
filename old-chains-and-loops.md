@@ -142,3 +142,14 @@ DO
  ```
 
 gotcha?? the trigger does not account for cyberware or body training (see below)
+
+### Not SRUish
+mjjaso
+```fauxscript
+$(map).on("tai", func(){
+        if((G:tai-month>4)&&(11>G:tai-month)) {
+                g:tai-pflip=
+          } else {
+          }
+  });
+```
