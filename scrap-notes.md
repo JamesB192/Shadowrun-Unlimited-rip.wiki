@@ -26,9 +26,9 @@ Adept Ink
 1. Wyverns Tooth
 1. - 
 1. Wyverns Tooth Penumbra Frosty
-1. Mars Van
-1. Mars Van
-1. Enderine Exit/Frosty
+1. frosty
+1. enderine chem
+1. Frosty
 1. - 
 1. Piper
 1. Boone
