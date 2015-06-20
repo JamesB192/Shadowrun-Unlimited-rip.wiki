@@ -31,9 +31,13 @@ Adept Ink
 1. Enderine Exit/Frosty
 1. - 
 1. Piper
-1. 
-1. 
-1. 
-1. 
+1. Boone
+1. Vigor
+1. trevor/greely
+1. greely
 1. Penumbra CLinic Vid Phone
-1. Graveyard (Wild Yak)
+1. chet (Wild Yak)
+1. vigor
+1. victor boone
+1. piper
+1. -
