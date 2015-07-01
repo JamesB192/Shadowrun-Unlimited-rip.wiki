@@ -143,6 +143,62 @@ DO
 
 gotcha?? the trigger does not account for cyberware or body training (see below)
 
+### Runs
+```fauxscript
+$(map).enter(cameraX) {
+        if(
+           (e.triggeringActor.team==Shadowrunners)&&
+           (g:skillTest>e.triggeringActor.quickness)&&
+           (g:alarmAlreadyActive==false)
+          ) {
+                displayText("You are not quick enough to and the camera spots you")
+                displayText("You rolled a")
+                displayText(g:skillTest.tostring())
+                throw(alarm)
+          }
+  }
+
+$(map).enter(laserTripwireX) {
+        if(e.triggeringActor.team==Shadowrunners) {
+                if(e.triggeringActor.intelligence>e.triggeringActor.quickness) {
+                        g:testPass="You are able to notice the tell-tale signs of a laser tripwire and carefully avoid setting off the alarm."
+                        g:testFail="You fail to notice the laser tripwire, break the beam and trigger the alarm."
+                  } else {
+                        g:testPass="You notice the beam of light at the last second and dance over the tripwire avoiding an alarm."
+                        g:testFail="You fail to notice the laser tripwire, stumble through it and trigger the alarm."
+                  }
+                if(
+                        max(e.triggeringActor.intelligence,e.triggeringActor.quickness)
+                        > g:skillTest
+                      ) {
+                        displayText(G:testPass)
+                  } else {
+                        displayText(G:testFail)
+                        throw(alarm)
+                  }
+                throw(test)
+          }
+  }
+
+$(map).interact(alarmPanelX) {
+        if(e.triggeringActor.team==Shadowrunners)
+                conversation(alarmPanels, e.triggeringActor)
+                enable(securityAlarmDisableTest)
+                throw(test)
+                g:alarmPaneID=1
+          } else {
+                displaytext("Damn, they triggered the alarm.")
+                throw(alarm)
+          }
+  }
+
+$(map).on(AlarmPanelTest) {
+
+                displayText("You rolled a")
+                displayText(g:skillTest.tostring())
+  }
+```
+
 ### Not SRUish
 mjjaso
 ```fauxscript
