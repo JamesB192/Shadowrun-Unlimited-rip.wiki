@@ -41,3 +41,22 @@ Adept Ink
 1. victor boone
 1. piper
 1. -
+
+### revised convo for skill extra buff (pass 2)
+```fauxscript
+if((freeKarma>currentLevel)
+   &&(prerequisite>currentLevel)
+   &&(currentLevel<racialMax)) {
+        currentLevel+=1;
+        freeKarma+=(0-currentLevel)
+  }
+
+///  make some sots above racialMax available at quadruple cost
+if(((freeKarma/4)>currentLevel)
+   &&(prerequisite>currentLevel)
+   &&(currentLevel<(racialMax*3/2))
+   &&(currentLevel>=racialMax)) {
+        currentLevel+=1;
+        freeKarma+=(0-(currentLevel*4))
+  }
+```
