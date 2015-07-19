@@ -1,3 +1,60 @@
+### SPU handling
+```fauxscript
+$(SPU A).interract(function() {
+	AccessIC="SPU 1";
+	Access_Node="SPU 1";
+	IC_Location="SPU 1";
+	AccessIC="Sub Procession Unit\n\n";
+	g:Skill_Test_Modifier=2;
+	enableTrigger("SPU 1 Hacked");
+	Conversation("Matrix-Access IC", persona.last());
+		// throw("IC Trip")
+		// throw("SpoofTest")
+	teleportCamera(persona.last());
+	throw("Matrix Test");
+});
+
+$(map).on("SpoofTest", function(){
+	if(g:SkillTest>(g:DeckerTraining+g:Program_Rating_SPOOF+curentactor.decking)) {
+		g:Spoof_Check=0;
+		You_Rolled_A();
+		throw("Masking Test");
+		endTurn(Actor.current);
+	  } else {
+		sound("Matrix BuffHit", 1, noloop);
+		g:Spoof_Check=0;
+		You_Rolled_A();
+		if(persona.last().nearestTaggedPropName("X"),hasTagName("Barrier")) {
+			plytext("You are able to spoof the system and disablel the Access IC without alerting the security system.");
+			deletePropsByTagName("Barrier", 10);
+		  }
+		if(persona.last().nearestTaggedPropName("X"),hasTagName("BarrierB")) {
+			plytext("You are able to spoof the login protocols and disablel the Access IC without alerting the security system.");
+			deletePropsByTagName("BarrierB", 10);
+		  }
+		throw("Node Hacked")
+	  }
+});
+
+
+$(map).on("IC Trip", function(){
+	spawnByTagName(IC_Location);
+	deletePropsByTagName("BarrierB", 10);
+	throw("IC Trip Node Disable");
+});
+
+$(map).on("IC Trip Node Disable", function(){
+	// All ifs would run simultaneously
+	if(persona.last().nearestTaggedPropName("Peaceful"),hasTagName("SPU 1")) {
+		//enableTrigger("SPU 1 Hacked");
+		//throw("Node Hacked");
+			//disableTrigger("SPU 1 Hacked");
+			disablePropInteraction("Sub Processing Unit A");
+			prop.setHacked("Sub Processing Unit A");
+	  }
+});
+```
+
 ### Run perils
 ```fauxscript
 $(map).interact(alarmPanelX) {
