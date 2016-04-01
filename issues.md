@@ -14,8 +14,6 @@ SrURP (Aide)
 
 ==> On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
 
-==> The "Dust the Dealer" dialog with Eric has two identical "Deal, I'll head ..." options when accepting the job.
-
 ==> When feeding the Free Spirit your "Living Energy" you don't lose Health even though your body drops.
 
 ==> On the character screen, Argyle's "ghoul fist" has "Icon is Missing"
@@ -27,10 +25,6 @@ SrURP (Aide)
 
 
 ==> While downloading paydata, the AR Popup incorrectly reads that you can have no more than 6 paydata files instead of 7.
-
-
-==> You can tell Eric that you've completed one of Frosty's runs and he'll pay you for the run. (I haven't tested other Fixers.) ... This does not seem to work in reverse.
-
 
 ==> "Stolen Goods" Mission Item does not seem to get removed properly, and sometimes multiples to clutter your "Mission Item" screen.
 
@@ -70,11 +64,14 @@ Not seeing it. bug hunt later
 
 * If you turn in the run that Eric "calls you in to talk face to face" by talking to him directly, he doesn't mention needing to talk to you, and his next dialog acts as if he did. (I discovered this while turning in a "package for Ray" run.
 
+==> The "Dust the Dealer" dialog with Eric has two identical "Deal, I'll head ..." options when accepting the job.
+
+==> You can tell Eric that you've completed one of Frosty's runs and he'll pay you for the run. (I haven't tested other Fixers.) ... This does not seem to work in reverse.
+
 # Issues
 
-* more/bettter labeled waypoints
+* more/better labeled waypoints
 * eliminate some loading screens
-* fix gimpy spirit in SappySapling
 * Mission variety
 * "Plot information" clear up
 
