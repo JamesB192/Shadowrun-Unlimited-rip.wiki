@@ -7,50 +7,25 @@ Shadowrun Unlimited (Alarm)
 SrURP (Aide)
 
 
-* When allowing the Free Spirit to drain your "living energy" it's possible for high Cha characters to "lose an Etiquette" that you can't buy back, at least as an (Cha 11) Elf.
-
-
-=> In Eric's warning call in "6 Weeks Later" picking the joke "What if they are throwing me a Red Sammie Party" skips whatever Eric is supposed to say and goes straight to Mike/Emma's "I *might* survive" line.
-
-=> Non Combat Skills cost One less Karma then is stated, which allows you to buy Rank 1 for Free. HOWEVER, if you have the "correct" amount, you lose the stated amount.
-
-=> Dispelling says that it is linked to "Willpower" but is really dependent upon Spellcasting. ((If possible to link to multiple skills, perhaps allowing it to use the higher of Spellcasting/Conjour might make sense.))
-
 =>In the first dialog you have with Eric in the Jump House, asking where you can find Cyberware/Magic doesn't work, but if you ask where you can buy gear later he does answer.
 
 => You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
 
-
-
 ==> IF you walk back to the Jump House to talk to Eric directly as opposed to calling him like Castle tells you to after finishing his first "Milk Run" the dialog runs exactly as if you were calling him, including him "hanging up" on you if you annoy him with the "Ork's Girlfriend" Joke.
-
 
 ==> Sometimes a ganger that has a melee weapon (baseball bat is the only one I've seen do this) will instead start punching you instead of using the weapon.
 
-
 ==> If you turn in the run that Eric "calls you in to talk face to face" by talking to him directly, he doesn't mention needing to talk to you, and his next dialog acts as if he did. (I discovered this while turning in a "package for Ray" run.
-
 
 ==> After Eric tells you that he needs to talk to you face to face, it is still possible to call him and ask for more jobs, at the end of each he'll repeat the "need to talk face to face" dialog. (This brought back fond memories of the exact same situation in the SEGA game so even if you didn't do it intentionally it is still a nice call back.)
 
-
 ==> On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
-
 
 ==> The "Dust the Dealer" dialog with Eric has two identical "Deal, I'll head ..." options when accepting the job.
 
-
 ==> When feeding the Free Spirit your "Living Energy" you don't lose Health even though your body drops.
 
-
 ==> On the character screen, Argyle's "ghoul fist" has "Icon is Missing"
-
-
-==> "Bail on Current Run" seems to be universal, as you can tell any Fixer that you want to cancel another Fixer's job.
-
-
-==> Ray Null's "Lonestar Officers Encounter" has two identical "Hello Officer ..." dialog choices.
-
 
 ==> Eric's "Ice the Sadist", using electronics to unlock the door opens the door (with the "easy" AR dialog) but triggers an alarm everytime. I tested with Electronics Rank 1 ... 2 ... 3 --- Also this seems to be linked to the "No yellow mission text at the bottom of the screen." I mentioned in the prior post.
 
@@ -66,6 +41,21 @@ SrURP (Aide)
 
 ==> "Stolen Goods" Mission Item does not seem to get removed properly, and sometimes multiples to clutter your "Mission Item" screen.
 
+## scratch
+* Ray Null's "Lonestar Officers Encounter" has two identical "Hello Officer ..." dialog choices.
+
+convo Lonestar_Encounter_Sec3 split 14.5 20.5 step 3?
+
+* "Bail on Current Run" seems to be universal, as you can tell any Fixer that you want to cancel another Fixer's job.
+
+only Eric lets you do this?
+
+
+* When allowing the Free Spirit to drain your "living energy" it's possible for high Cha characters to "lose an Etiquette" that you can't buy back, at least as an (Cha 11) Elf.
+
+waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
+
+
 ## Upstream
 * Armor values seem to only update after the first combat while wearing it finishes.
 
@@ -74,6 +64,12 @@ SrURP (Aide)
 -- Update on the "Fight Club" ... with another new character I was able to make the first Fight Club match start by "rewinding" to the prior save and trying again, this time making sure to talk to Max, then double checking the stash and talking to Max a second time. However, what happened when I tried to raise through the Ranks, only 1 out of every 4-5 matches would spawn an opponent and the others would simply declare me the "winner" when nobody spawned.
 
 * When upgrading your Sony Deck's memory with Quick Jack, it says your Deck "can have a max of MP MP worth of storage" 
+
+* In Eric's warning call in "6 Weeks Later" picking the joke "What if they are throwing me a Red Sammie Party" skips whatever Eric is supposed to say and goes straight to Mike/Emma's "I *might* survive" line.
+
+* Non Combat Skills cost One less Karma then is stated, which allows you to buy Rank 1 for Free. HOWEVER, if you have the "correct" amount, you lose the stated amount.
+
+* Dispelling says that it is linked to "Willpower" but is really dependent upon Spellcasting. ((If possible to link to multiple skills, perhaps allowing it to use the higher of Spellcasting/Conjour might make sense.))
 
 # Issues
 
