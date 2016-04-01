@@ -6,16 +6,9 @@ Shadowrun Unlimited (Alarm)
 
 SrURP (Aide)
 
-
-=>In the first dialog you have with Eric in the Jump House, asking where you can find Cyberware/Magic doesn't work, but if you ask where you can buy gear later he does answer.
-
 => You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
 
-==> IF you walk back to the Jump House to talk to Eric directly as opposed to calling him like Castle tells you to after finishing his first "Milk Run" the dialog runs exactly as if you were calling him, including him "hanging up" on you if you annoy him with the "Ork's Girlfriend" Joke.
-
 ==> Sometimes a ganger that has a melee weapon (baseball bat is the only one I've seen do this) will instead start punching you instead of using the weapon.
-
-==> If you turn in the run that Eric "calls you in to talk face to face" by talking to him directly, he doesn't mention needing to talk to you, and his next dialog acts as if he did. (I discovered this while turning in a "package for Ray" run.
 
 ==> After Eric tells you that he needs to talk to you face to face, it is still possible to call him and ask for more jobs, at the end of each he'll repeat the "need to talk face to face" dialog. (This brought back fond memories of the exact same situation in the SEGA game so even if you didn't do it intentionally it is still a nice call back.)
 
@@ -50,11 +43,13 @@ convo Lonestar_Encounter_Sec3 split 14.5 20.5 step 3?
 
 only Eric lets you do this?
 
-
 * When allowing the Free Spirit to drain your "living energy" it's possible for high Cha characters to "lose an Etiquette" that you can't buy back, at least as an (Cha 11) Elf.
 
 waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
 
+* In the first dialog you have with Eric in the Jump House, asking where you can find Cyberware/Magic doesn't work, but if you ask where you can buy gear later he does answer.
+
+Not seeing it. bug hunt later
 
 ## Upstream
 * Armor values seem to only update after the first combat while wearing it finishes.
@@ -70,6 +65,10 @@ waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
 * Non Combat Skills cost One less Karma then is stated, which allows you to buy Rank 1 for Free. HOWEVER, if you have the "correct" amount, you lose the stated amount.
 
 * Dispelling says that it is linked to "Willpower" but is really dependent upon Spellcasting. ((If possible to link to multiple skills, perhaps allowing it to use the higher of Spellcasting/Conjour might make sense.))
+
+* IF you walk back to the Jump House to talk to Eric directly as opposed to calling him like Castle tells you to after finishing his first "Milk Run" the dialog runs exactly as if you were calling him, including him "hanging up" on you if you annoy him with the "Ork's Girlfriend" Joke.
+
+* If you turn in the run that Eric "calls you in to talk face to face" by talking to him directly, he doesn't mention needing to talk to you, and his next dialog acts as if he did. (I discovered this while turning in a "package for Ray" run.
 
 # Issues
 
