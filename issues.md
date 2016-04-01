@@ -43,7 +43,11 @@ waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
 
 * In the first dialog you have with Eric in the Jump House, asking where you can find Cyberware/Magic doesn't work, but if you ask where you can buy gear later he does answer.
 
-Not seeing it. bug hunt later
+confirmed as an impossible bug.
+
+* In Eric's warning call in "6 Weeks Later" picking the joke "What if they are throwing me a Red Sammie Party" skips whatever Eric is supposed to say and goes straight to Mike/Emma's "I *might* survive" line.
+
+confirmed as an impossible bug.
 
 ## Upstream
 * Armor values seem to only update after the first combat while wearing it finishes.
@@ -53,8 +57,6 @@ Not seeing it. bug hunt later
 -- Update on the "Fight Club" ... with another new character I was able to make the first Fight Club match start by "rewinding" to the prior save and trying again, this time making sure to talk to Max, then double checking the stash and talking to Max a second time. However, what happened when I tried to raise through the Ranks, only 1 out of every 4-5 matches would spawn an opponent and the others would simply declare me the "winner" when nobody spawned.
 
 * When upgrading your Sony Deck's memory with Quick Jack, it says your Deck "can have a max of MP MP worth of storage" 
-
-* In Eric's warning call in "6 Weeks Later" picking the joke "What if they are throwing me a Red Sammie Party" skips whatever Eric is supposed to say and goes straight to Mike/Emma's "I *might* survive" line.
 
 * Non Combat Skills cost One less Karma then is stated, which allows you to buy Rank 1 for Free. HOWEVER, if you have the "correct" amount, you lose the stated amount.
 
