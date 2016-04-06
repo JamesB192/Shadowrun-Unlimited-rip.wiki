@@ -8,11 +8,9 @@ SrURP (Aide)
 
 * You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
 * On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
-* When feeding the Free Spirit your "Living Energy" you don't lose Health even though your body drops.
 * On the character screen, Argyle's "ghoul fist" has "Icon is Missing"
 * Eric's "Ice the Sadist", using electronics to unlock the door opens the door (with the "easy" AR dialog) but triggers an alarm everytime. I tested with Electronics Rank 1 ... 2 ... 3 --- Also this seems to be linked to the "No yellow mission text at the bottom of the screen." I mentioned in the prior post.
 * Ares Predator II is considered "illegal" by Lonestar, but the "Burst Capable" Heavy Pistol is not.
-* While downloading paydata, the AR Popup incorrectly reads that you can have no more than 6 paydata files instead of 7.
 * "Stolen Goods" Mission Item does not seem to get removed properly, and sometimes multiples to clutter your "Mission Item" screen.
 
 ## scratch
@@ -45,6 +43,11 @@ waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
 * In the first dialog you have with Eric in the Jump House, asking where you can find Cyberware/Magic doesn't work, but if you ask where you can buy gear later he does answer.
 * In Eric's warning call in "6 Weeks Later" picking the joke "What if they are throwing me a Red Sammie Party" skips whatever Eric is supposed to say and goes straight to Mike/Emma's "I *might* survive" line.
 * After Eric tells you that he needs to talk to you face to face, it is still possible to call him and ask for more jobs, at the end of each he'll repeat the "need to talk face to face" dialog. (This brought back fond memories of the exact same situation in the SEGA game so even if you didn't do it intentionally it is still a nice call back.)
+
+## Fixed in prerelease
+* When feeding the Free Spirit your "Living Energy" you don't lose Health even though your body drops.
+* While downloading paydata, the AR Popup incorrectly reads that you can have no more than 6 paydata files instead of 7.
+* Redmond Barrens appears to have a "universal spawn point" where no matter how you enter the map you appear in the intersection close to "Downtown" ... "Graveyard" ... "Mr Johnson's Meet Site"
 
 # Issues
 
