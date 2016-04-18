@@ -10,28 +10,14 @@ SrURP (Aide)
 * On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
 * Eric's "Ice the Sadist", using electronics to unlock the door opens the door (with the "easy" AR dialog) but triggers an alarm everytime. I tested with Electronics Rank 1 ... 2 ... 3 --- Also this seems to be linked to the "No yellow mission text at the bottom of the screen." I mentioned in the prior post.
 
-SR Unlimited (Alcohol)
-
-SrURP (Aide)
-
-* Redmond Barrens appears to have a "universal spawn point" where no matter how you enter the map you appear in the intersection close to "Downtown" ... "Graveyard" ... "Mr Johnson's Meet Site"
-
 SR Unlimited (Alda)
 
 SrURP (Alda)
 
-* On Eric's "Milk Run", when you call him on the comm to let him know that the job is done the dialog for "face-to-face" runs, and when you talk to him face to face, the "comm call" dialog runs.
-* When entering "The Rat's Nest" the load screen doesn't pause at "continue" like the rest of the maps do.
-* Every once in a while, when entering the fight pits, the screen will simply "go black" ... I can still see and move my mouse and the game doesn't crash, it just 'hangs' at the black screen. --- I think it happens between you chosing to enter the pits and the "Pit Fighter" trash talking you but I'm not sure what I'm doing differently.
 * On Frosty's "Enderdine Lab" run with Argyle, Verum, and Clockwork using Decking to "hack the maglock doors" doesn't do anything. Verified... even reloaded and tried it multiple times... gives me the success message but does not unlock the doors
-* If you save in the matrix and then restore... sometimes the nodes become inactive and you are unable to hack them
-* Getting "kicked out" of the Jackels Lantern if you try to enter without a mission spawns you next to the "Rat's Nest" entrance.
-* Colt American L36 (pistol) requires a weapon permit. -- Honestly I think I'd recommend changing Trevor's "what weapons require a permit" to say that light pistols/melee weapons are legal and everything else requires a permit. ... Then I'd label the Streetline Special and Colt American L36 as "light pistols" and everything else as heavy pistols.
-* While escorting Ray Null with a high enough heat that the "Lonestar Encounter" reconizes you as "that wanted felon" and attacks, there are two "Hello Officer ..." dialogs, but one is greyed out. 
-* In the referenced Lonestar encounter the two officer's AI has them making full moves down the street and around the corner next to the "Stuffer Shack" across from the Royal Apartments, never attacking either Ray Null or Emma. // Ray Null behaves similarly, only she runs towards the Barrens.
 * Eye Datajacks & Induction Datajacks do not have "alpha" grade versions of themselves.
-* When a Matrx System is at "active alert" resetting the CPU doesn't appear to do anything. {This may be as intended, but I'm not sure.} ---UPDATE--- After messing around in the system some more this appears to be an UI Issue and the "resetting CPU is probably working just fine.
-* One of the random Matrix Systems has an uninteractable Node called "Security SPU (Yellow 8)" ... It appears as if there should be more nodes beyond it. {If it matters, I had tripped a system wide active alert prior to reaching this Node.}
+* When a Matrix System is at "active alert" resetting the CPU doesn't appear to do anything. {This may be as intended, but I'm not sure.} ---UPDATE--- After messing around in the system some more this appears to be an UI Issue and the "resetting CPU is probably working just fine.
+* One of the random Matrix Systems has an un-interact-able Node called "Security SPU (Yellow 8)" ... It appears as if there should be more nodes beyond it. {If it matters, I had tripped a system wide active alert prior to reaching this Node.}
 * The jack in the Generax/Bottling Plant does not take you to the "Bottling Plant Matrix", but instead dumps you in a "jack point node" with nothing to do but jack out.
 
 
@@ -53,12 +39,28 @@ waiting for me to rewrite Xalnu. autopeel academic loopy trigger overload.
 I really think this is ustreamish, but I can't confirm yet.
 
 * Ares Predator II is considered "illegal" by Lonestar, but the "Burst Capable" Heavy Pistol is not.
+* Colt American L36 (pistol) requires a weapon permit. -- Honestly I think I'd recommend changing Trevor's "what weapons require a permit" to say that light pistols/melee weapons are legal and everything else requires a permit. ... Then I'd label the Streetline Special and Colt American L36 as "light pistols" and everything else as heavy pistols.
+
+re-evaluate drain resistance of most firearms.
 
 I'm not sure what is causing this, but I have some thoughts involving incomplete coverage of various weapons with the drain resistance setting
 
+* When entering "The Rat's Nest" the load screen doesn't pause at "continue" like the rest of the maps do.
+
+This is intentional. there is no text for anyone to read there. write some text and re-add the stupid delay.
+
 ## Upstreamish
+* If you save in the matrix and then restore... sometimes the nodes become inactive and you are unable to hack them
 * Armor values seem to only update after the first combat while wearing it finishes.
 * Sometimes a ganger that has a melee weapon (baseball bat is the only one I've seen do this) will instead start punching you instead of using the weapon.
+
+## Fixed in Aldehyde
+
+* On Eric's "Milk Run", when you call him on the comm to let him know that the job is done the dialog for "face-to-face" runs, and when you talk to him face to face, the "comm call" dialog runs.
+* Every once in a while, when entering the fight pits, the screen will simply "go black" ... I can still see and move my mouse and the game doesn't crash, it just 'hangs' at the black screen. --- I think it happens between you choosing to enter the pits and the "Pit Fighter" trash talking you but I'm not sure what I'm doing differently.
+* Getting "kicked out" of the Jackals Lantern if you try to enter without a mission spawns you next to the "Rat's Nest" entrance.
+* While escorting Ray Null with a high enough heat that the "Lonestar Encounter" recognizes you as "that wanted felon" and attacks, there are two "Hello Officer ..." dialogs, but one is grayed out. 
+* In the referenced Lonestar encounter the two officer's AI has them making full moves down the street and around the corner next to the "Stuffer Shack" across from the Royal Apartments, never attacking either Ray Null or Emma. // Ray Null behaves similarly, only she runs towards the Barrens.
 
 # Issues
 
