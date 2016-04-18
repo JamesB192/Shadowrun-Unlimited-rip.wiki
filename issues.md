@@ -15,9 +15,8 @@ SR Unlimited (Alda)
 SrURP (Alda)
 
 * On Frosty's "Enderdine Lab" run with Argyle, Verum, and Clockwork using Decking to "hack the maglock doors" doesn't do anything. Verified... even reloaded and tried it multiple times... gives me the success message but does not unlock the doors
-* Eye Datajacks & Induction Datajacks do not have "alpha" grade versions of themselves.
 * When a Matrix System is at "active alert" resetting the CPU doesn't appear to do anything. {This may be as intended, but I'm not sure.} ---UPDATE--- After messing around in the system some more this appears to be an UI Issue and the "resetting CPU is probably working just fine.
-* One of the random Matrix Systems has an un-interact-able Node called "Security SPU (Yellow 8)" ... It appears as if there should be more nodes beyond it. {If it matters, I had tripped a system wide active alert prior to reaching this Node.}
+* One of the random Matrix Systems has an uninteractable Node called "Security SPU (Yellow 8)" ... It appears as if there should be more nodes beyond it. {If it matters, I had tripped a system wide active alert prior to reaching this Node.}
 * The jack in the Generax/Bottling Plant does not take you to the "Bottling Plant Matrix", but instead dumps you in a "jack point node" with nothing to do but jack out.
 
 
@@ -48,6 +47,10 @@ I'm not sure what is causing this, but I have some thoughts involving incomplete
 * When entering "The Rat's Nest" the load screen doesn't pause at "continue" like the rest of the maps do.
 
 This is intentional. there is no text for anyone to read there. write some text and re-add the stupid delay.
+
+* Eye Datajacks & Induction Datajacks do not have "alpha" grade versions of themselves.
+
+Eyejacks were not in DMS and the embedded Street Samurai Catalog never had them. The 'Trode mesh is already 0 essence and alphaware is principally for lower essence drain and otherwise unavailable features.
 
 ## Upstreamish
 * If you save in the matrix and then restore... sometimes the nodes become inactive and you are unable to hack them
