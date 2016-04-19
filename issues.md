@@ -6,8 +6,6 @@ Shadowrun Unlimited (Alarm)
 
 SrURP (Aide)
 
-* You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
-* On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
 * Eric's "Ice the Sadist", using electronics to unlock the door opens the door (with the "easy" AR dialog) but triggers an alarm everytime. I tested with Electronics Rank 1 ... 2 ... 3 --- Also this seems to be linked to the "No yellow mission text at the bottom of the screen." I mentioned in the prior post.
 
 SR Unlimited (Alda)
@@ -64,6 +62,12 @@ Eyejacks were not in DMS and the embedded Street Samurai Catalog never had them.
 * Getting "kicked out" of the Jackals Lantern if you try to enter without a mission spawns you next to the "Rat's Nest" entrance.
 * While escorting Ray Null with a high enough heat that the "Lonestar Encounter" recognizes you as "that wanted felon" and attacks, there are two "Hello Officer ..." dialogs, but one is grayed out. 
 * In the referenced Lonestar encounter the two officer's AI has them making full moves down the street and around the corner next to the "Stuffer Shack" across from the Royal Apartments, never attacking either Ray Null or Emma. // Ray Null behaves similarly, only she runs towards the Barrens.
+
+## Fixed in Alder
+* When allowing the Free Spirit to drain your "living energy" it's possible for high Cha characters to "lose an Etiquette" that you can't buy back, at least as an (Cha 11) Elf.
+* You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
+* On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
+
 
 # Issues
 
