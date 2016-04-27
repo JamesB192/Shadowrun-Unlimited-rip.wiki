@@ -15,8 +15,6 @@ SrURP (Alda)
 * On Frosty's "Enderdine Lab" run with Argyle, Verum, and Clockwork using Decking to "hack the maglock doors" doesn't do anything. Verified... even reloaded and tried it multiple times... gives me the success message but does not unlock the doors
 * When a Matrix System is at "active alert" resetting the CPU doesn't appear to do anything. {This may be as intended, but I'm not sure.} ---UPDATE--- After messing around in the system some more this appears to be an UI Issue and the "resetting CPU is probably working just fine.
 * One of the random Matrix Systems has an uninteractable Node called "Security SPU (Yellow 8)" ... It appears as if there should be more nodes beyond it. {If it matters, I had tripped a system wide active alert prior to reaching this Node.}
-* The jack in the Generax/Bottling Plant does not take you to the "Bottling Plant Matrix", but instead dumps you in a "jack point node" with nothing to do but jack out.
-
 
 ## scratch
 * Ray Null's "Lonestar Officers Encounter" has two identical "Hello Officer ..." dialog choices.
@@ -67,6 +65,10 @@ Eyejacks were not in DMS and the embedded Street Samurai Catalog never had them.
 * When allowing the Free Spirit to drain your "living energy" it's possible for high Cha characters to "lose an Etiquette" that you can't buy back, at least as an (Cha 11) Elf.
 * You are able to take a cab to "the docks" IF you have a run there (Tested with Eric's Thug Cleaning Mission). However, if you do so, the Barrens/Docks transition point remains yellow with a quest compass marker pointing towards it even after you turn the run in. (I turned the run in via commcall while in the Docks.) 
 * On the "Apartment Sadist" missions sometimes the "Yellow Mission Text" at the bottom of the screen is blank after you kill him, but the yellow X is still there to clear.
+
+## Fixed in Ale
+* The jack in the Generax/Bottling Plant does not take you to the "Bottling Plant Matrix", but instead dumps you in a "jack point node" with nothing to do but jack out.
+* Frosty asked me to delete an active case from a PI Agencies' system, I found the file under Client Records {The mid-level data cache} ... but had to actually delete it under Active Investigations {The high-end data cache}.
 
 
 # Issues
