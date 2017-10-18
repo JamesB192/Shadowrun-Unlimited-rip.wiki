@@ -48,10 +48,28 @@ conv:LoneStar_Patrol_pt_1() {
 * Ruger Sporter 10/22
 
 #### 7
+* Ares Monofilament Sword
+* Centurion Laser Crescent Axe
 * Narcoject Rifle
 
 #### 6
 * Defiance T-250
+* Enfield AS-7
+* Mossberg CMDT
+* Remington Model 990
+* Remington Roomsweeper
+* Winchester Model 21
+
+#### 5
+* AK-97 Carbine SMG
+* Beretta Model 70
+* HK227
+* HK227 (Silenced)
+* HK MP-5 TX
+* Ingram Smartgun
+* Sandler TMP
+* SCK Model 100.
+* Uzi III
 
 #### 2
 * Ares Crusader MP
@@ -77,6 +95,7 @@ conv:LoneStar_Patrol_pt_1() {
 * Seco LD-100
 
 #### 0
+* Defiance AZ-150 Super Stun Baton
 * Streetline Special
 * Tiffani Self-Defender
 * Walther Palm Pistol
