@@ -2,30 +2,24 @@
 
 | name1|name2|name3 | Size (in Mp)|UI Name|
 |------|-----|------|------------:|-------|
-|
 |	1|	1a|	1b|	10|	Local Survey Datafile|
 |	2|	2a|	2b|	10|	Employee Scheduling Datafile|
 |	3|	3a|	3b|	10|	Email Data|
-|
 |	4|	4a|	4b|	20|	Security Procedures|
 |	5|	5a|	5b|	20|	Email Data|
 |	6|	6a|	6b|	20|	System Activity|
-|
 |	7|	7a|	|	30|	Corporate Profile|
 |	8a|	8a|	|	30|	Corporate Profile|
 |	9|	9a|	|	30|	Long Range Goals|
 |	10|	10a|	|	30|	Long Range Goals|
 |	11|	|	|	30|	Capital Expenditure|
-|
 |	12|	12a|	12b|	50|	Capital Expenditure|
 |	13|	13a|	|	50|	Security Expenses|
 |	14|	14a|	|	50|	Security Expenses|
 |	15|	15a|	|	50|	Local Accounts|
-|
 |	16|	16a|	16b|	75|	Local Accounts|
 |	17|	17a|	17b|	75|	Corporate Accounts|
 |	18|	18a|	18b|	75|	Bank Account Numbers|
-|
 |	19|	19a|	|	100|	Bank Account Numbers|
 |	20|	20a|	|	100|	Prototype Blueprints|
 |	21|	|	|	100|	Classified Corporate Files|
