@@ -1,4 +1,12 @@
 ```fauxscript
+hubScene:LonestarEncounter() {
+  if((runIdentifier!=38)&&(runIdentifier!=39) {
+    g:ConcealmentCheck=randInt(1,12)
+    // other stuff that does not matter here
+    conversation2(LoneStar_Patrol_pt_1, PC:0, Lonestar1)
+   }
+ }
+
 conv:LoneStar_Patrol_pt_1() {
   if((g:Notoriety<30)&&(g:ConcealmentCheck<=pc0:SECRETSAUCE)) {
      // Notice the weapons
