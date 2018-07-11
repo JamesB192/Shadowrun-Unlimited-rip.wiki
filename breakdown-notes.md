@@ -1,4 +1,4 @@
-# paydata
+# pay data
 
 | name1|name2|name3 | Size (in Mp)|UI Name|
 |------|-----|------|------------:|-------|
@@ -46,7 +46,7 @@
 ### Graveyard
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
-|-	|-10	|0	|18	|S	|spawn (redmond)	|
+|-	|-10	|0	|18	|S	|spawn (Redmond)	|
 |2	|-29	|0	|-13	|S	|XalthuCatacomb	|
 
 
@@ -89,6 +89,7 @@
 ### Docks
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-906   |-24    |0      |-1     |N      |Mitsuhama HQ|
 |1	|7	|0	|-57	|E	|Warehouse|
 |4	|25	|0	|-11	|N	|Redmond|
 |-	|25	|0	|-11	|N	|spawn (Redmond)|
@@ -110,6 +111,9 @@
 ### Northside
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-908   |-56    |0      |152    |S      |Mitsuhama HQ|
+|-907   |-17    |0      |201    |S      |Mitsuhama HQ|
+|-900   |-46    |0      |188    |S       |Mitsuhama HQ|
 |1 	|20	|0	|188	|N	|Downtown|
 |2	|-2	|0	|215	|E	|Generax|
 |4	|-43	|0	|210	|S	|Telestrian|
