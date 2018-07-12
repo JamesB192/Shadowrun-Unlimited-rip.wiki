@@ -46,6 +46,7 @@
 ### Graveyard
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-997   |       |0      |       |S      |sewers         |
 |-	|-10	|0	|18	|S	|spawn (Redmond)	|
 |2	|-29	|0	|-13	|S	|XalthuCatacomb	|
 
@@ -66,6 +67,7 @@
 ### Rat's Nest
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-996   |25     |0      |189    |S      |sewers         |
 |-	|47	|0	|51	|N	|Redmond	|
 |-	|87	|0	|-25	|S	|ArenaExit	|
 |-	|52	|0	|-69	|S	|ArenaEntrance	|
@@ -73,6 +75,7 @@
 ### Redmond
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-992   |       |0      |       |S      |sewers         |
 |0	|-43	|0	|207	|S	|WyvernsTooth|
 |1	|14	|0	|161	|E	|Downtown|
 |3	|-53	|0	|214	|S	|Docks|
@@ -89,6 +92,7 @@
 ### Docks
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-995   |-13    |0      |-14    |S      |sewers         |
 |-906   |-24    |0      |-1     |N      |Mitsuhama HQ|
 |1	|7	|0	|-57	|E	|Warehouse|
 |4	|25	|0	|-11	|N	|Redmond|
@@ -97,6 +101,7 @@
 ### DownTown
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-993   |5      |0      |-3     |S      |sewers         |
 |2	|-14	|0	|40	|W	|Redmond|
 |5	|-54	|0	|19	|S	|Apartments|
 |6	|-53	|0	|-8.7	|S	|CastleClinic|
@@ -111,6 +116,7 @@
 ### Northside
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-994   |-92    |0      |190    |S      |sewers         |
 |-908   |-56    |0      |152    |S      |Mitsuhama HQ|
 |-907   |-17    |0      |201    |S      |Mitsuhama HQ|
 |-900   |-46    |0      |188    |S       |Mitsuhama HQ|
@@ -125,6 +131,7 @@
 ### Penumbra
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-998   |-81    |0      |36     |S      |sewers         |
 |3	|-63	|0	|3	|E	|Puyallup	|
 |13	|-86	|0	|24	|E	|Downtown	|
 |15	|11	|0	|-3	|E	|AdamsClinic	|
@@ -134,6 +141,7 @@
 ### Puyallup
 |Number	|X	|Y	|Z	|Direction |From    |
 |-------|-------|-------|-------|----------|--------|
+|-999   |115    |0      |266    |S      |sewers         |
 |1	|167	|0	|313	|W	|Penumbra	|
 |2	|143	|0	|283	|E	|WildYak	|
 |5	|155	|0	|304	|S	|WareSafehouse	|
