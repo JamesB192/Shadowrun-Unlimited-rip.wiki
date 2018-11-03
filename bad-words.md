@@ -17,3 +17,4 @@ Insert random misspelled words here for auto-substitution
 |seattle|Seattle|
 |Shadowun|Shadowrun|
 |succeessfully|successfully|
+|Ofiice|Office|
